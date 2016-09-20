@@ -12,5 +12,5 @@
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/register%20local%20storage.PNG?raw=true)
 ### Login Page
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/login%20fail.PNG?raw=true)
-### Mashup Page
+### Map Page
 ![](https://github.com/UdayKiranDora/ASE-3/blob/master/documentation/home%20page.PNG?raw=true)
